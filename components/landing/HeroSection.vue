@@ -18,8 +18,9 @@
 }
 
 .about {
-  font-size: .8rem;
-  line-height: 1.8em;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.6em;
   max-width: 80%;
 }
 
@@ -90,7 +91,7 @@
 @media (--res-mobile) {
   .model-pane {
     width: 100%;
-    height: 70%;
+    height: 50%;
   }
 
   .heading-large {
