@@ -31,6 +31,8 @@
   padding: 2rem;
   position: relative;
   max-width: 30rem;
+
+  overflow-x: hidden;
 }
 
 .form-panel::before {
@@ -199,7 +201,7 @@ const validateEmail = (emailAddress: string) => {
   }
 
   if (personalEmailDomains.includes(emailDomain)) {
-    return t('landing.contact.nonWorkEmailAddress', {DOMAIN: emailDomain})
+    return t('landing.contact.nonWorkEmailAddress')
   }
 
   // ok

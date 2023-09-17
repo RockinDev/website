@@ -88,9 +88,9 @@ landing:
     buttonText: Send
     requestSentText: Your contact request was received! Please check your inbox to pick a time slot to talk to our team.
 
-    invalidName: Please type your name
-    invalidEmail: Please type a valid work email address
-    nonWorkEmailAddress: Please use your work email address, {DOMAIN} not supported.
+    invalidName: Please type your name.
+    invalidEmail: Please type a valid work email address.
+    nonWorkEmailAddress: Please use a valid work email address.
 
     locations:
       us:
