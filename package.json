@@ -13,7 +13,7 @@
     "serve": "serve --cors -p 3000 dist/"
   },
   "devDependencies": {
-    "@csstools/postcss-global-data": "^1.0.3",
+    "@csstools/postcss-global-data": "^2.1.0",
     "@nuxtjs/i18n": "^8.0.0-beta.12",
     "@types/node": "^20.3.2",
     "@types/three": "^0.154.0",
@@ -23,7 +23,7 @@
     "eslint-plugin-vue": "^9.15.1",
     "nuxt": "^3.7.3",
     "nuxt-svgo": "^3.1.0",
-    "postcss-custom-media": "^9.1.5",
+    "postcss-custom-media": "^10.0.0",
     "serve": "^14.2.0",
     "typescript": "5.0.4"
   },
