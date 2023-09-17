@@ -6,7 +6,6 @@
 }
 
 .heading-large {
-  font-family: var(--heading-font);
   word-break: break-all;
   font-weight: 700;
   font-size: 10rem;

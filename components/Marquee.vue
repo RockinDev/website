@@ -1,6 +1,5 @@
 <style scoped>
 .marquee {
-  font-family: var(--heading-font);
   position: relative;
   display: block;
   text-align: center;

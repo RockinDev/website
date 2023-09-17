@@ -26,7 +26,6 @@
 }
 
 .text {
-  font-family: var(--heading-font);
   text-transform: uppercase;
   text-align: center;
   font-weight: 700;
