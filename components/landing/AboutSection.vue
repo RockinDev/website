@@ -39,7 +39,7 @@
 </style>
 
 <template>
-  <div id="about" class="full-page flex-col section">
+  <div id="about" class="full-page flex-col section scroll-snap-align-start">
     <span class="landing-title text-outline">{{ t('landing.about.title' ) }}</span>
 
     <div class="icon-container flex-gap">
