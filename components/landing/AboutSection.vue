@@ -26,11 +26,10 @@
 }
 
 .text {
-  text-transform: uppercase;
   text-align: center;
-  font-weight: 700;
-  letter-spacing: .04rem;
-  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: .06rem;
+  font-size: 1.2rem;
   line-height: 1.4rem;
   padding: 0 1rem;
   animation-delay: 500ms;
