@@ -3,7 +3,7 @@
 
 ENV=dev
 SRC_DIR=$(PWD)/..
-BUILD_DIR=$(SRC_DIR)/.output/public
+BUILD_DIR=.output/public
 
 AWS_PROFILE=
 AWS_REGION=us-east-1
@@ -38,9 +38,9 @@ endif
 build:
 	@echo "Building webapp..."
 	@cd ..; yarn generate
-	@rm $(BUILD_DIR)/200.html
-	@rm $(BUILD_DIR)/404.html
-	@cp $(SRC_DIR)/config/robots.$(ENV).txt $(BUILD_DIR)/robots.txt
+	@rm $(SRC_DIR)/$(BUILD_DIR)/200.html
+	@rm $(SRC_DIR)/$(BUILD_DIR)/404.html
+	@cp $(SRC_DIR)/config/robots.$(ENV).txt $(SRC_DIR)/$(BUILD_DIR)/robots.txt
 
 sync:
 	@echo "Syncing build with bucket..."
