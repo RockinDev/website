@@ -3,12 +3,12 @@ flag: 🇺🇸
 company:
   name: RockinDev
   tagline: Tech Reimagined
-  description: Next-gen digital solutions
+  description: Otherworldly digital solutions
 
 nav:
   blog: Blog
   contact: Contact us
-  about: Why us
+  about: About
   services: Services
 
 footer:
@@ -19,7 +19,7 @@ landing:
   hero:
     header: Reimagine
     title: Technology
-    about: Welcome to RockinDev, where imagination meets innovation. We craft captivating user experiences that shape the digital landscape through cutting-edge interface design, hyper-scalable cloud solutions, AI and blockchain technology, unlocking new realms of possibility.
+    about: We enable Ed-Tech, Entertainment and Gaming companies through advanced digital solutions, helping them focus on what really matters; delighting customers, scaling up and monetizing.
 
   video:
     loading: loading
@@ -30,18 +30,21 @@ landing:
       - 再考する
 
   about:
-    title: Why we rock
+    title: What we do
+
+    point:
+      text: We *(partner)* with our clients to help them ace their *(digital transformation)* journey.
 
     heart:
-      text: We craft beautiful products *(users love)*, making sure no detail goes unnoticed.
+      text: We build cutting-edge solutions that *(accelerate market adoption)*, helping you stand out from the crowd.
+
     arrows:
-      text: We solve challenging technical problems through *(future-proof)* solutions.
-    point:
-      text: We provide *(expert guidance)*, leading your team through the entire product cycle.
+      text: We solve challenging problems through *(hyper-scalable)* solutions that do the heavy-lifting for you and your team.
+
     cta: get in touch
 
   features:
-    title: Features
+    title: Services
     items:
       - title: Artificial intelligence
         text: Unleash the future with AI integrations that make solving hard problems a thing of the past. From conversational voice-enabled chatbots to recommendation algorithms, we'll sprinkle human-like brilliance into your products.
