@@ -53,7 +53,7 @@ const { t } = useI18n()
 
 const navLinks = [
   { route: '/#about', text: t('nav.about') },
-  { route: '/#features', text: t('landing.features.title') },
+  { route: '/#services', text: t('landing.features.title') },
   { route: '/#projects', text: t('landing.portfolio.title') },
 ]
 
