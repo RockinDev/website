@@ -55,7 +55,7 @@ const navLinks = [
   { route: '/#about', text: t('nav.about') },
   { route: '/#services', text: t('landing.features.title') },
   { route: '/#projects', text: t('landing.portfolio.title') },
-  { route: '/careers', text: t('nav.careers') },
+  { route: '/jobs', text: t('nav.jobs') },
 ]
 
 const router = useRouter()
