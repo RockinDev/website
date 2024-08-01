@@ -8,8 +8,8 @@
     "clean": "rm -fr .nuxt .output dist",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "lint": "eslint ./ --ext .ts,.vue",
-    "format": "eslint ./ --ext .ts,.vue --fix",
+    "lint": "",
+    "format": "",
     "serve": "serve --cors -p 3000 dist/"
   },
   "devDependencies": {
@@ -17,10 +17,6 @@
     "@nuxtjs/i18n": "^8.3.3",
     "@types/node": "^22.0.2",
     "@types/three": "^0.167.1",
-    "@typescript-eslint/eslint-plugin": "^8.0.0",
-    "@typescript-eslint/parser": "^8.0.0",
-    "eslint": "^9.8.0",
-    "eslint-plugin-vue": "^9.27.0",
     "nuxt": "^3.12.4",
     "nuxt-svgo": "^4.0.2",
     "postcss-custom-media": "^10.0.8",
