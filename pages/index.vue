@@ -2,9 +2,7 @@
   <HeroSection />
   <VideoSection />
   <ValidationSection />
-  <!-- <AboutSection /> -->
   <FeaturesSection />
-  <PortfolioSection />
   <StackSection />
   <ContactSection />
 </template>
@@ -18,9 +16,7 @@ import { useThemeManager } from 'composables/themeManager'
 import HeroSection from 'components/landing/HeroSection.vue'
 import VideoSection from 'components/landing/VideoSection.vue'
 import ValidationSection from 'components/landing/ValidationSection.vue'
-import AboutSection from 'components/landing/AboutSection.vue'
 import FeaturesSection from 'components/landing/FeaturesSection.vue'
-import PortfolioSection from 'components/landing/PortfolioSection.vue'
 import StackSection from 'components/landing/StackSection.vue'
 import ContactSection from 'components/landing/ContactSection.vue'
 
