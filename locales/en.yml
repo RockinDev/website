@@ -79,7 +79,7 @@ landing:
     projects:
       minipcr:
         title: miniPCR Digital
-        description: "We partnered with miniPCR Bio to develop their flagship e-learning platform to teach students on how to use their cutting-edge biotech products.\\nminiPCR delivers their technology to the International Space Station and we're proud to be a strategic partner on their digital journey."
+        description: "We launched miniPCR's flagship e-learning web platform to educate biotech professionals and students alike on how to use their advanced biotech products, which are actively being used in labs and schools across the US, as well as at the International Space Station."
         accent: '#003e82'
         cta:
           text: Read case study

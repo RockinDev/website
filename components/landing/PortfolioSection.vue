@@ -102,7 +102,7 @@
         <div class="flex-col slide-text">
           <span class="slide-title landing-subtitle">{{ item.title }}</span>
           <p v-for="p in item.description">{{ p }}</p>
-          <Button v-if="item.cta" small :text="item.cta.text" @click="onNavigate(item.cta.route)" />
+          <Button style="margin-top: 2rem;" v-if="item.cta" small :text="item.cta.text" @click="onNavigate(item.cta.route)" />
         </div>
         <img class="slide-img no-pointer-events" :src="item.image" />
       </div>
@@ -135,13 +135,7 @@ import forestifyImg from 'assets/images/portfolio/forestify.png'
 const { t } = useI18n()
 
 const copy = [
-  {
-    title: t('landing.portfolio.projects.ristband.title'),
-    image: ristbandImg,
-    description: t('landing.portfolio.projects.ristband.description').split('\\n'),
-    accent: t('landing.portfolio.projects.ristband.accent')
-  },
-  {
+{
     title: t('landing.portfolio.projects.minipcr.title'),
     image: minipcrImg,
     description: t('landing.portfolio.projects.minipcr.description').split('\\n'),
@@ -150,6 +144,12 @@ const copy = [
       text:  t('landing.portfolio.projects.minipcr.cta.text'),
       route: '/case-study-how-we-built-a-globally-scalable-e-learning-platform'
     }
+  },
+  {
+    title: t('landing.portfolio.projects.ristband.title'),
+    image: ristbandImg,
+    description: t('landing.portfolio.projects.ristband.description').split('\\n'),
+    accent: t('landing.portfolio.projects.ristband.accent')
   },
   {
     title: t('landing.portfolio.projects.forestify.title'),
