@@ -51,7 +51,7 @@ import { useNuxtApp } from 'nuxt/app'
 const { t } = useI18n()
 
 const navLinks = [
-  { route: '/#services', text: t('landing.features.title') },
+  { route: '/#services', text: t('nav.services') },
   { route: '/projects', text: t('landing.portfolio.title') },
   { route: '/jobs', text: t('nav.jobs') },
 ]
