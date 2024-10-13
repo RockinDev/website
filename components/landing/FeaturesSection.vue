@@ -148,6 +148,6 @@ const items = [
 ]
 
 const onIntersect = (e: IntersectionObserverEntry[]) => {
-  addClassIfVisible(e[0], 'fade-in')
+  addClassIfVisible(e[0], 'slide-in-left-or-bottom')
 }
 </script>

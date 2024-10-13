@@ -14,6 +14,7 @@
   overflow: hidden;
   transition: all 150ms ease-out;
 
+  font-family: var(--primary-font);
   font-weight: 600;
   font-size: 1.1rem;
   line-height: normal;
@@ -85,7 +86,7 @@
 </style>
 
 <template>
-  <div
+  <button
     class="button"
     :style="style_"
     @click="onClick"
@@ -94,7 +95,7 @@
     <div :class="`button-background ${loading ? 'button-glow': ''}`" :style="backgroundStyle_" />
     <div v-if="icon" class="button-icon" v-html="svg_" />
     <span :class="`button-text non-breaking-text ${icon ? 'text-with-icon' : ''}`">{{ text }}</span>
-  </div>
+  </button>
 </template>
 
 <script setup lang="ts">

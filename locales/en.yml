@@ -20,8 +20,6 @@ landing:
   hero:
     header: Welcome to RockinDev
     about: At RockinDev, we build standout digital products that turn users into raving fans, helping companies transform into digital native brands to unlock outsized growth at global scale.
-    # about: At RockinDev, we build standout digital products that turn users into raving fans, monetizing frictionlessly and helping transform companies into digital native brands.
-    # about: We help companies build standout digital products that turn users into raving fans, monetizing frictionlessly and transforming organizations into digital native brands.
     cta: Let's talk
 
   video:
