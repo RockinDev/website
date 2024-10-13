@@ -9,6 +9,7 @@ nav:
   contact: Contact us
   about: About
   services: Services
+  projects: Portfolio
   jobs: Jobs
 
 footer:
@@ -17,18 +18,20 @@ footer:
 
 landing:
   hero:
-    header: Reimagine
-    title: Rockin Dev
-    about: We help companies build standout digital products that turn users into raving fans, monetizing frictionlessly and transforming organizations into digital native brands.
+    header: Welcome to RockinDev
+    about: At RockinDev, we build standout digital products that turn users into raving fans, helping companies transform into digital native brands to unlock outsized growth at global scale.
+    # about: At RockinDev, we build standout digital products that turn users into raving fans, monetizing frictionlessly and helping transform companies into digital native brands.
+    # about: We help companies build standout digital products that turn users into raving fans, monetizing frictionlessly and transforming organizations into digital native brands.
     cta: Let's talk
 
   video:
     loading: loading
     marquee:
-      - reimagine
-      - 重新想像
-      - أعد تخيل
-      - 再考する
+      - builders
+      - strategists
+      - tinkerers
+      - coders
+      - designers
     text:
       - Welcome to RockinDev, where imagination meets innovation.
       - We are a team of creative technologists with a passion for building innovative digital products that push boundaries, unlocking new avenues for growth while leading the way through our clients’ digital journey.
@@ -50,7 +53,7 @@ landing:
     title: Our services
     items:
       - title: Web development
-        text: From vibrant landing pages to full-fledged web applications, we put global audiences at your fingertips through carefully-crafted web experiences that delight users and grow with your business.
+        text: From full-fledged web apps to vibrant landing pages, we put global audiences at your fingertips through carefully-crafted web experiences that delight users throughout their digital journey.
         cta: Read more
 
       - title: Cloud engineering
@@ -58,11 +61,11 @@ landing:
         cta: Read more
 
       - title: Machine learning
-        text: We productize machine learning tech by leveraging modern training workflows, imbuing digital products with near-human intelligence, making teams orders of magnitude more productive.
+        text: We productize machine learning technology by leveraging modern training workflows, imbuing digital products with near-human intelligence, making teams orders of magnitude more productive.
         cta: Read more
 
       - title: Immersive development
-        text: We are experts at crafting immersive, interactive experiences that captivate audiences craving new forms of expression and seeking novel experiences and interactions.
+        text: We are experts at crafting immersive experiences, captivating audiences who crave new forms of expression and seek innovative experiences.
         cta: Read more
 
     cta: Case studies
