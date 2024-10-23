@@ -41,11 +41,12 @@
     </span>
 
     <span
-      v-for="(locale, i) of locales"
+      v-for="(l, i) of locales"
       class="link nav-link pos-relative non-breaking-text"
-      @click="onSwitchLanguage(locale.code)"
+      :class="{'no-pointer-events': l.code === locale}"
+      @click="onSwitchLanguage(l.code)"
     >
-      {{ locale.code }}
+      {{ l.code }}
     </span>
 
   </div>
@@ -73,7 +74,8 @@ const onNavigateToBlog = () => {
 }
 
 const onSwitchLanguage = (languageCode: string) => {
-  console.debug('onSwitchLanguage()', languageCode)
-  setLocale(languageCode)
+  if (locale.value !== languageCode) {
+    setLocale(languageCode)
+  }
 }
 </script>

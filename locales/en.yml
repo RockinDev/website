@@ -81,16 +81,13 @@ landing:
 
       forestify:
         title: Forestify
-        description: "Forestify is an Ethereum-based decentralized app (a.k.a. \"dapp\") that allows users to invest in natural habitat restoration projects through nature-backed NFTs in a gamified experience with several tiers of rewards, producing a truly virtuous cycle."
+        description: "Forestify is an Ethereum dapp (a.k.a. \"decentralized app\") that allows users to invest in natural habitat restoration projects through nature-backed NFTs in a gamified experience with several tiers of rewards, producing a truly virtuous cycle of investment plus ecosystem restoration."
         accent: '#a2f838'
 
       groovly:
         title: Groovly
-        description: "\"TikTok for music\", Groovly is an audio platform that allows independent artists to upload short music tracks as well as unfinished projects to promote their work and grow their fan base."
+        description: "The \"TikTok of music\", Groovly is an music marketing platform that allows independent artists to upload demo music tracks to promote their work, grow their fan base and get signed by labels."
         accent: 'hsl(195 100% 50%)'
-
-  stack:
-    title: Our stack
 
   contact:
     title: Get in touch
