@@ -42,8 +42,17 @@ export default defineNuxtConfig({
   modules: [
     'nuxt-svgo',
     '@nuxtjs/i18n',
-    '@pinia/nuxt'
+    '@pinia/nuxt',
+    '@nuxt/content',
   ],
+
+  nitro: {
+    prerender: {
+      routes: [
+        '/services/web'
+      ]
+    }
+  },
 
   imports: {
     autoImport: false
