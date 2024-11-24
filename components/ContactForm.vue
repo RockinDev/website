@@ -102,7 +102,7 @@
     :class="{ 'form-panel-glow': props.glow }"
     class="pos-relative form-panel flex-col"
   >
-    <span class="form-text landing-subtitle text-gradient">{{ t('landing.contact.formTitle') }}</span>
+    <span class="landing-subtitle text-gradient">{{ t('landing.contact.formTitle') }}</span>
     <span class="form-text">{{ t('landing.contact.formSubtitle') }}</span>
     <TextInput
       ref="nameField"

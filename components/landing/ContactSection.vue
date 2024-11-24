@@ -10,6 +10,7 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: 4rem;
+  margin-top: 2rem;
 }
 
 @media (--res-narrow) {
@@ -47,11 +48,8 @@
 <template>
   <div id="contact" class="section pos-relative flex-col">
     <span class="landing-title">{ {{ t('landing.contact.title') }} }</span>
-    <div style="display: inline; margin-bottom: 2rem">
-      <span class="landing-subtitle text-gradient">{{ t('landing.contact.subtitle') }}</span>
-    </div>
-    <div class="panel-container flex-row">
 
+    <div class="panel-container flex-row">
       <div class="location-panel flex-col">
         <div class="location flex-row flex-gap selectable">
           <LocationIcon class="location-icon" />
