@@ -123,7 +123,7 @@ const items = computed(() => [
     title: t('landing.features.items[0].title'),
     text: t('landing.features.items[0].text'),
     cta: t('landing.features.items[0].cta'),
-    to: blogUrl + '/?tag=web',
+    to: '/services/web',
   },
   {
     img: datacenter,

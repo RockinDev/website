@@ -1,14 +1,15 @@
 <style scoped>
 .section {
-  padding-top: 5rem;
+  padding-top: 6rem;
   padding-bottom: 2rem;
   margin: 0 auto;
 }
 </style>
 
 <template>
-  <main class="section content-section pos-relative flex-col">
+  <main class="section content-section pos-relative flex-col flex-gap flex-center">
     <slot />
+    <ContactForm />
   </main>
   <Nav />
   <Footer />
@@ -18,6 +19,7 @@
 import { useHead } from '#imports'
 import Nav from 'components/Nav.vue'
 import Footer from 'components/Footer.vue'
+import ContactForm from '@/components/ContactForm.vue'
 
 useHead({
   link: [
