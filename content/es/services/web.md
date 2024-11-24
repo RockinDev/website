@@ -1,6 +1,5 @@
 ---
 title: Servicios Web
-description: ¡Hola!
 ---
 
 ## Rockeando la web, a tu manera

@@ -18,6 +18,7 @@ const locales = [
 // All Nuxt Content-based routes that need to be prerendered
 const contentRoutes = [
   '/services/web',
+  '/services/cloud',
 ]
 
 // outputs all the Nuxt content routes including all locales

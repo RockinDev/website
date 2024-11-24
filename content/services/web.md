@@ -1,6 +1,5 @@
 ---
-title: Web Services
-description: Howdy.
+title: Web Development
 ---
 
 ## Rockin' the Web, Your Way!

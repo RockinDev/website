@@ -1,5 +1,8 @@
 <template>
-  <ContentDoc />
+  <ContentDoc v-slot="{ doc }">
+    <h1 class="text-gradient">{{ doc.title }}</h1>
+    <ContentRenderer :value="doc" />
+  </ContentDoc>
 </template>
 
 <script setup lang="ts">

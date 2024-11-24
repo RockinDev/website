@@ -18,7 +18,7 @@
 <script setup lang="ts">
 import { useHead } from '#imports'
 import Nav from 'components/Nav.vue'
-import Footer from 'components/Footer.vue'
+import Footer from '@/components/Footer.vue'
 import ContactForm from '@/components/ContactForm.vue'
 import { useI18n } from 'vue-i18n'
 
