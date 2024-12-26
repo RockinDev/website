@@ -76,8 +76,7 @@ export default defineNuxtConfig({
   content: {
     markdown: {
       anchorLinks: false
-    },
-    documentDriven: true
+    }
   },
 
   imports: {
