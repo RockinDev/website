@@ -9,7 +9,7 @@
 <template>
   <main class="section content-section pos-relative flex-col flex-gap">
     <slot />
-    <ContactForm />
+    <FooterCTA />
   </main>
   <Nav />
   <Footer />
@@ -21,7 +21,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import Nav from 'components/Nav.vue'
 import Footer from '@/components/Footer.vue'
-import ContactForm from '@/components/ContactForm.vue'
+import FooterCTA from '@/components/FooterCTA.vue'
 import { useI18n } from 'vue-i18n'
 import { useRuntimeConfig } from 'nuxt/app'
 

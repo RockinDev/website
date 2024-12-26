@@ -1,5 +1,6 @@
 ---
 title: Ingeniería en la Nube
+description: En RockinDev, somos expertos en **Ingeniería en la Nube**, desarrollando soluciones innovadoras para convertir tus ideas más audaces en productos escalables, eficientes y rentables, que puedan evolucionar y crecer junto a tu visión.
 ---
 
 ### Transformando ideas en realidades escalables

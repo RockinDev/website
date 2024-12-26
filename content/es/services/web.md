@@ -1,11 +1,11 @@
 ---
 title: Desarrollo Web
-description:
+description: En RockinDev, no solo creamos sitios web; creamos experiencias que deleitan a los usuarios a lo largo de todo su viaje digital. Ya sea que estés renovando tu sitio web existente, creando nuevas páginas de marketing o lanzando una plataforma empresarial SaaS, cubrimos todas tus necesidades.
 ---
 
 ## Eleva tu presencia en la web
 
-En RockinDev, no solo creamos sitios web y aplicaciones; creamos experiencias que deleitan a los usuarios a lo largo de todo su recorrido digital. Nos tomamos el tiempo para **entender completamente tu visión** y luego la hacemos realidad con **diseños impresionantes**, **funcionalidad impecable** y utilizando **tecnologías web modernas** que dejan huella.
+En RockinDev, no solo creamos sitios web; creamos experiencias que deleitan a los usuarios a lo largo de todo su viaje digital. Nos tomamos el tiempo para **entender completamente tu visión** y luego la hacemos realidad con **diseños impresionantes**, **funcionalidad impecable** y utilizando **tecnologías web modernas** que dejan huella.
 
 Ya sea que estés renovando tu sitio web existente, creando nuevas páginas de marketing o lanzando una plataforma empresarial SaaS, cubrimos todas tus necesidades.
 

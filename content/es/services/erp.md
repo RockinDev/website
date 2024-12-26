@@ -1,6 +1,6 @@
 ---
 title: Soluciones empresariales
-description:
+description: En RockinDev nos aliamos contigo para revolucionar la forma en que opera tu negocio. Apoyándonos el poder de ERPNext, ofrecemos sistemas empresariales personalizados que se adaptan a las necesidades únicas de tu negocio, optimizan procesos y reducen costos operativos.
 ---
 
 ## Transforma las operaciones de tu negocio con la experiencia en ERPNext de RockinDev

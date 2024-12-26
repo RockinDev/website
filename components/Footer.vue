@@ -66,7 +66,7 @@
     <Separator margin="0" />
     <div class="footer-text">
       <span>{{ t('footer.pre') }} </span>
-      <HeartIcon class="subtitle-decoration" />
+      <HeartIcon class="subtitle-decoration pulse" />
       <span>@ RockinDev®️ {{ thisYear }}. </span>
       <span>{{ t('footer.notice') }}</span>
     </div>

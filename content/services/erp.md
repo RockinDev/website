@@ -1,6 +1,6 @@
 ---
 title: Enterprise solutions
-description:
+description: We partner with you to revolutionize the way your business operates. Leveraging the power of ERPNext, we deliver tailored enterprise systems that meet your business' unique needs, streamline processes, and reduce operational costs.
 ---
 
 ## Transforming your business operations

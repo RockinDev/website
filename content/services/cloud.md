@@ -1,5 +1,6 @@
 ---
 title: Cloud Engineering
+description: At RockinDev, we are cloud engineering experts, developing cutting-edge cloud solutions to turn your boldest ideas into scalable, efficient, and cost-effective products that can evolve and grow with your vision.
 ---
 
 ### Transforming ideas into scalable realities

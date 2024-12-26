@@ -1,11 +1,11 @@
 ---
 title: Web Development
-description:
+description: At RockinDev, we don't just build websites; we craft experiences that delight users throughout their entire digital journey. Whether you're revamping your existing website, creating new marketing pages or launching an enterprise SaaS platform, we've got your needs fully covered.
 ---
 
 ## Elevate your web presence
 
-At RockinDev, we don't just build websites and applications; we create experiences that delight users throughout their entire digital journey. We take the time to fully **understand your vision**, and then we bring it to life with **stunning designs**, **seamless functionality**, using **modern web technologies** that pack a punch.
+At RockinDev, we don't just build websites; we craft experiences that delight users throughout their entire digital journey. We take the time to fully **understand your vision**, and then we bring it to life with **stunning designs**, **seamless functionality**, using **modern web technologies** that pack a punch.
 
 Whether you're revamping your existing website, creating new marketing pages or launching an enterprise SaaS platform, we've got your needs fully covered.
 
